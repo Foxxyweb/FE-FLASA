@@ -1,0 +1,7 @@
+.footer-section {
+    background-color: var(--color-dark-red);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+}

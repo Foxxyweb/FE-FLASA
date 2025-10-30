@@ -1,0 +1,42 @@
+/* src/components/navbar.css */
+
+nav, .navbar, .navbar-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 12px 60px; /* semula 18px → lebih ramping */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  z-index: 1000;
+  box-shadow: none;
+}
+
+/* logo */
+nav .navbar-logo img,
+.navbar .navbar-logo img {
+  height: 50px; /* semula 60px → biar pas */
+}
+
+/* link */
+nav .nav-links,
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+
+nav .nav-links a,
+.navbar .nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color .2s ease;
+}
+
+nav .nav-links a:hover {
+  color: #ffd7b5;
+}

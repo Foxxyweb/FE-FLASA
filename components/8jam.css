@@ -1,0 +1,208 @@
+:root {
+    --color-primary: #8B4513; 
+    --color-secondary: #f7a800; 
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-background-white: #fff; 
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--color-text-dark);
+    background-color: var(--color-primary); 
+    position: relative;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- NAVIGASI BAR --- */
+/* ---------------------------------------------------------------------- */
+.navbar-container {
+    background-color: var(--color-primary);
+}
+.navbar-menu {
+    background-color: var(--color-primary);
+    min-height: 70px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar-logo img {
+    height: 45px; /* Logo diperkecil */
+}
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-grow: 1; 
+    justify-content: center; 
+    align-items: center;
+}
+.nav-item a {
+    color: white;
+    padding: 25px 20px;
+    display: block;
+    position: relative;
+}
+.nav-item.active a {
+    color: var(--color-text-dark); 
+    background-color: var(--color-secondary); 
+    border-radius: 5px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- CONTAINER RESEP UTAMA (Melengkung) --- */
+/* ---------------------------------------------------------------------- */
+
+.resep-main-container {
+    background-color: var(--color-primary); 
+    position: relative;
+    z-index: 1;
+    padding-bottom: 50px; 
+}
+
+/* Background Wrapper Putih yang Melengkung */
+.background-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--color-background-white); /* AREA PUTIH */
+    padding: 20px 0;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px; 
+}
+
+/* Kurva Merah Bata di Bawah Area Putih */
+.background-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; 
+    left: 0;
+    width: 100%;
+    height: 100px; 
+    background-color: var(--color-primary); 
+    border-top-left-radius: 100% 50%; 
+    border-top-right-radius: 100% 50%;
+    z-index: 3;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- STYLING ISI RESEP --- */
+/* ---------------------------------------------------------------------- */
+
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: var(--color-secondary);
+    color: white;
+    font-size: 30px;
+    line-height: 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+    text-decoration: none;
+    z-index: 10;
+    font-weight: bold;
+}
+
+.resep-content-box {
+    max-width: 700px;
+    margin: 0 auto;
+    /* Padding bawah yang cukup agar teks tidak terpotong kurva */
+    padding: 0 20px 80px 20px; 
+    position: relative;
+    z-index: 5;
+}
+
+.resep-title {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: var(--color-primary);
+    text-align: center;
+    margin: 20px 0 40px 0; 
+}
+
+.resep-hero-image {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.resep-hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Styling Bagian Bahan dan Langkah */
+.resep-section {
+    text-align: left;
+    margin-top: 30px;
+    padding-bottom: 20px;
+}
+
+.resep-section h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+/* Styling Daftar Bahan (Untuk 1 kolom bahan Kue 8 Jam) */
+.bahan-section ul,
+.langkah-section ol {
+    list-style-type: disc; /* Bullet point standar untuk bahan */
+    padding-left: 20px;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.bahan-section li {
+    font-size: 1.1em;
+    color: var(--color-text-dark);
+}
+
+/* Styling Langkah Pembuatan (Numbered List) */
+.langkah-section ol {
+    list-style: decimal; /* Menggunakan nomor */
+}
+.langkah-section li {
+    font-size: 1.1em;
+    color: var(--color-text-dark);
+    margin-bottom: 8px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- FOOTER KUNING --- */
+/* ---------------------------------------------------------------------- */
+.footer-kuning {
+    background-color: var(--color-secondary);
+    color: var(--color-text-dark);
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9em;
+    position: relative;
+    z-index: 10; 
+    margin-top: 0;
+}

@@ -1,0 +1,184 @@
+/* --- Variabel Warna Dasar (Diubah Menjadi Merah) --- */
+:root {
+    /* Merah Agak Gelap untuk Navbar & Background Kartu */
+    --color-primary: #905D22;      
+    
+    /* Merah Terang untuk Highlight (Garis Bawah Aktif, Border Kartu, Footer) */
+    --color-secondary: #905D22;    
+    
+    --color-text-dark: #333;
+    --color-text-light: #fff; /* Teks Putih */
+    --color-bg-light: #f9f9f9; /* Latar Belakang Body */
+    
+    /* Border Kartu Artikel Merah Terang */
+    --color-card-border: #8B4513; 
+    
+    /* Background Kartu Artikel Merah Agak Gelap */
+    --color-card-bg: #905D22;      
+}
+
+/* --- Reset & Base Styles --- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-light); 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- NAVIGASI BAR (Terpusat) --- */
+/* ---------------------------------------------------------------------- */
+
+.navbar-container {
+    background-color: var(--color-primary); /* MERAH AGAK GELAP */
+}
+.navbar-menu {
+    display: flex;
+    background-color: var(--color-primary); /* MERAH AGAK GELAP */
+    min-height: 70px; 
+    padding: 0 5%;
+    justify-content: flex-start; 
+}
+.navbar-logo {
+    padding: 5px 20px; 
+    display: flex;
+    align-items: center;
+    flex-shrink: 0; 
+}
+.navbar-logo img {
+    height: 70px; 
+}
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center; 
+    flex-grow: 1; 
+    justify-content: center; 
+}
+.nav-item a {
+    color: white; /* Teks Putih */
+    padding: 25px 20px;
+    display: block;
+    position: relative;
+}
+
+/* Styling Highlight Garis Bawah untuk item aktif */
+.nav-item.active a {
+    color: var(--color-text-light); /* Teks Putih */
+}
+.nav-item.active a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 3px; 
+    background-color: var(--color-secondary); /* MERAH TERANG */
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- SECTION ARTIKEL (Dengan Latar Belakang Merah) --- */
+/* ---------------------------------------------------------------------- */
+
+.artikel-section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    
+    /* Latar Belakang Section */
+    background-color: var(--color-secondary); /* MERAH TERANG */
+    border-radius: 25px; 
+}
+
+.artikel-card {
+    display: flex; 
+    background-color: var(--color-card-bg); /* MERAH AGAK GELAP */
+    border: 3px solid var(--color-card-border); /* MERAH TERANG */
+    border-radius: 25px; 
+    margin-bottom: 25px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.2s; 
+}
+
+.artikel-card:hover {
+    transform: translateY(-5px); 
+}
+
+.artikel-image {
+    flex: 0 0 35%; 
+    min-width: 180px; 
+}
+
+.artikel-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block; 
+}
+
+.artikel-content {
+    flex: 1; 
+    padding: 20px 25px; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+}
+
+.artikel-content h3 {
+    margin: 0 0 10px 0; 
+    font-size: 1.4em; 
+    color: var(--color-text-light); /* Teks Putih */
+    font-weight: bold;
+}
+
+.artikel-content p {
+    margin: 0;
+    font-size: 1em; 
+    color: var(--color-text-light); /* Teks Putih */
+    line-height: 1.6; 
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- FOOTER ARTIKEL (Merah) --- */
+/* ---------------------------------------------------------------------- */
+.footer-section { 
+    background-color: var(--color-secondary); /* MERAH TERANG */
+    color: var(--color-text-light); /* Teks Putih */
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9em;
+    margin-top: 40px; 
+}
+
+/* --- Media Query untuk Responsif (Opsional) --- */
+@media (max-width: 768px) {
+    .artikel-card {
+        flex-direction: column; 
+        border-radius: 15px; 
+    }
+    .artikel-image {
+        flex-basis: auto; 
+        max-height: 200px; 
+    }
+    .artikel-content {
+        padding: 15px;
+    }
+    .artikel-content h3 {
+        font-size: 1.2em;
+    }
+}

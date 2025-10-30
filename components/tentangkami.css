@@ -1,0 +1,280 @@
+/* --- Variabel Warna Dasar --- */
+:root {
+    --color-primary: #8B572A; /* Merah Bata (Latar Belakang Utama/Navbar) */
+    --color-secondary: #f7a800; /* Kuning/Emas (Highlight) */
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-bg-light: #f9f9f9; 
+    --color-bg-content: #fff; /* Putih untuk area konten */
+    --color-card-border: #f7a800; 
+    --color-card-bg: #fff; 
+    --color-kontak-border: #8B572A; /* Warna Merah Tua untuk border kontak */
+}
+
+/* --- Reset & Base Styles --- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--color-text-dark);
+    background-color: var(--color-primary); 
+    position: relative;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- NAVIGASI BAR (Dengan Logo Kecil dan Terpusat) --- */
+/* ---------------------------------------------------------------------- */
+
+.navbar-container {
+    background-color: var(--color-primary);
+    position: relative;
+    z-index: 2; 
+}
+.navbar-menu {
+    background-color: var(--color-primary);
+    min-height: 70px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: flex-start;
+}
+.navbar-logo {
+    padding: 5px 20px; 
+    display: flex;
+    align-items: center;
+    flex-shrink: 0; 
+}
+.navbar-logo img {
+    /* 💥 PERUBAHAN: Tinggi logo diperkecil 💥 */
+    height: 45px; 
+}
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-grow: 1; 
+    justify-content: center; 
+    align-items: center;
+}
+.nav-item a {
+    color: white;
+    padding: 25px 20px;
+    display: block;
+    position: relative;
+}
+.nav-item.active a {
+    color: var(--color-text-dark); 
+    background-color: var(--color-secondary); 
+    border-radius: 5px;
+}
+.nav-item.active a::after {
+    content: none; 
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* --- SECTION: HERO TENTANG KAMI (Logo Besar & Deskripsi) --- */
+/* ---------------------------------------------------------------------- */
+
+.about-hero-section {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 80px 5%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    clip-path: polygon(0 0, 100% 0, 100% 95%, 0% 100%);
+}
+
+.about-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-logo-large img {
+    max-width: 90%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    font-size: 1.2em;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.find-us {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.info-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.info-list li {
+    margin-bottom: 8px;
+    font-size: 1em;
+}
+
+.yellow-dot {
+    color: var(--color-secondary);
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- SECTION: VISI DAN MISI --- */
+/* ---------------------------------------------------------------------- */
+
+.visi-misi-section {
+    background-color: var(--color-primary); 
+    padding: 60px 5%;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    color: var(--color-text-light);
+    
+    /* Efek Latar Belakang Jembatan Ampera */
+    background-image: url('ampera_bg.png'); 
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+.visi-misi-section h2 {
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.visi-misi-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.visi-misi-card {
+    background-color: var(--color-secondary); 
+    color: var(--color-text-dark);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    text-align: left;
+    flex: 1;
+}
+
+.visi-card {
+    max-width: 350px; 
+}
+
+.misi-card {
+    max-width: 550px; 
+}
+
+.card-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--color-primary); 
+}
+
+.visi-card p {
+    line-height: 1.6;
+}
+
+.misi-card ol {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.misi-card li {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- SECTION: KONTAK KAMI --- */
+/* ---------------------------------------------------------------------- */
+
+.kontak-section {
+    background-color: var(--color-bg-content); 
+    padding: 40px 5% 80px;
+    text-align: center;
+}
+
+.kontak-card {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 3px solid var(--color-kontak-border); 
+    border-radius: 10px;
+    background-color: var(--color-background-white);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.kontak-card h2 {
+    font-size: 1.8em;
+    color: var(--color-primary);
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.kontak-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    font-size: 1.1em;
+    line-height: 2;
+}
+
+.kontak-label {
+    font-weight: bold;
+    color: var(--color-kontak-border);
+    margin-right: 5px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* --- FOOTER BAR KUNING --- */
+/* ---------------------------------------------------------------------- */
+
+.footer-kuning {
+    background-color: var(--color-primary);
+    color: var(--color-text-dark);
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9em;
+    margin-top: 0;
+}
+
+/* --- Media Query untuk Responsif (Opsional) --- */
+@media (max-width: 768px) {
+    .about-hero-section {
+        padding: 40px 5%;
+    }
+    .visi-misi-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .visi-misi-card {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,398 @@
+/* =======================
+   STYLES.CSS — FLASA WEB
+   ======================= */
+
+/* --- FONT & RESET --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* ======================
+   NAVBAR + HERO SECTION
+   ====================== */
+
+.hero-section {
+  background: linear-gradient(to bottom, #9c592a 0%, #b76b33 40%, #b76b33 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 120px;
+  height: 100vh;
+  color: #fff;
+  position: relative;
+}
+
+/* LOGO DAN NAVBAR */
+.navbar-container {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 25px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  z-index: 10;
+}
+
+.navbar-logo img {
+  height: 60px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li.active a {
+  color: #ffe1b1;
+}
+
+/* HERO CONTENT */
+.hero-content {
+  max-width: 500px;
+  z-index: 5;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: #ffe1b1;
+  color: #9c592a;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #fff;
+  color: #9c592a;
+}
+
+/* HERO IMAGE */
+.hero-image {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 450px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ======================
+   SECTION - ISTIMEWA
+   ====================== */
+.section-istimewa {
+  background-color: #fff;
+  padding: 100px 120px;
+  text-align: center;
+}
+
+.section-istimewa h2 {
+  color: #9c592a;
+  font-size: 32px;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.istimewa-card {
+  width: 230px;
+  text-align: center;
+}
+
+.istimewa-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.istimewa-card p {
+  font-size: 15px;
+  color: #444;
+}
+
+/* ======================
+   SECTION - KATEGORI
+   ====================== */
+.section-kategori {
+  background-color: #b76b33;
+  padding: 100px 120px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.kategori-card {
+  background-color: #fff;
+  border-radius: 15px;
+  width: 300px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.kategori-img-container {
+  position: relative;
+}
+
+.kategori-img-container img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+}
+
+.play-button svg {
+  transform: translateX(3px);
+}
+
+.kategori-card h3 {
+  color: #9c592a;
+  margin: 15px 0 10px;
+}
+
+.kategori-card p {
+  color: #555;
+  font-size: 15px;
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin-top: 10px;
+  color: #fff;
+  background-color: #9c592a;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #b76b33;
+}
+
+/* ======================
+   SECTION - REKOMENDASI
+   ====================== */
+.section-rekomendasi {
+  background-color: #fff;
+  padding: 10px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rekomendasi-content {
+  max-width: 500px;
+}
+
+.rekomendasi-content h2 {
+  color: #9c592a;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.rekomendasi-content p {
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* ======================
+   SECTION - RESEP
+   ====================== */
+.section-resep {
+  background-color: #b76b33;
+  padding: 100px 120px;
+  text-align: center;
+  color: #fff;
+}
+
+.section-resep h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.resep-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.resep-card {
+  background-color: #fff;
+  color: #333;
+  width: 280px;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.resep-header {
+  background-color: #9c592a;
+  color: #fff;
+  padding: 10px;
+  font-weight: 600;
+}
+
+.resep-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.resep-card p {
+  padding: 15px;
+  font-size: 14px;
+}
+
+.btn-resep {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #fff;
+  background-color: #9c592a;
+  padding: 8px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.btn-more-recipes {
+  display: inline-block;
+  margin-top: 40px;
+  color: #9c592a;
+  background-color: #fff;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-more-recipes:hover {
+  background-color: #ffe1b1;
+}
+
+/* ======================
+   VIDEO MODAL
+   ====================== */
+.video-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* ======================
+   RESPONSIVE
+   ====================== */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 40px;
+    height: auto;
+  }
+
+  .hero-image img {
+    width: 300px;
+    margin-top: 30px;
+  }
+
+  .section-istimewa,
+  .section-kategori,
+  .section-rekomendasi,
+  .section-resep {
+    padding: 60px 30px;
+  }
+}
+
+/* Tambahkan di paling bawah file CSS utama kamu */
+
+section,
+.hero-section + * {
+  margin-top: 150px; /* kasih jarak antara hero/nav dengan section berikutnya */
+}
